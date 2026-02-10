@@ -6,7 +6,7 @@ int main()
 {
     int num;
     int x;
-    int a;
+
     
 
 
@@ -15,11 +15,11 @@ int main()
     cin >> num;
 
     x = num * 2;
-    x = a + 10;
-    x = a / 2;
-    x = a - num;
+    x = x + 10;
+    x = x / 2;
+    x = x - num;
 
-    cout << "Your Magic number is......" << a << " ! " << endl;
+    cout << "Your Magic number is......" << x << " ! " << endl;
 
     return 0;
 
